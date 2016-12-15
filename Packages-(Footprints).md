@@ -16,11 +16,16 @@
 	- Silkscreen of footprint should have a width of 0.008". 0.005" is allowed for 0603 or smaller packages. Make it look good.
 	- Avoid silkscreen under part - this may affect reflow negatively.
 
+![Example footprints](https://github.com/sparkfun/SparkFun-Eagle-Libraries/raw/master/images/FootprintExample.png)
+
 - IPC defines standards for courtyard excess for component footprints. Examples of these can be seen on our small SMC packages used for resistors and capacitors. These are drawn as rectangles (0.002" wide lines) on the tKeepout, or possibly bKeepout layers.
 	- The courtyard is defined as the smallest rectangular area that can contain the component and its land pattern.
 	- Courtyard excess is a buffer around this to mark the minimum electrical and mechanical clearances around the courtyard.
 	- IPC 7351 defines 3 sizes of courtyard excess; minimum (least 0.1 mm), medium (nominal 0.25 mm), and maximum (most 0.5 mm)
 	- At SparkFun we use 0.2 mm courtyard excess rounded to the nearest 0.05 mm. This is roughly the nominal defined by the standard. 
+
+![Courtyard example](https://github.com/sparkfun/SparkFun-Eagle-Libraries/raw/master/images/CourtyardExcess.png)
+
 - Pins
 	- Make pin names numeric.
 		- BGA pins should be labeled by their standard alphanumeric code.
