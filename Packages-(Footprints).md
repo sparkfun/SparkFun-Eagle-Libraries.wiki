@@ -18,6 +18,8 @@
 
 ![Example footprints](https://github.com/sparkfun/SparkFun-Eagle-Libraries/raw/master/images/FootprintExample.png)
 
+_Here are several footprints in use. Notice that the specifics of each part change from package to package, but the style stays consistent. Silk widths, polarity markings, paste reduction, and QFN pad windowing is illustrated._
+
 - IPC defines standards for courtyard excess for component footprints. Examples of these can be seen on our small SMC packages used for resistors and capacitors. These are drawn as rectangles (0.002" wide lines) on the tKeepout, or possibly bKeepout layers.
 	- The courtyard is defined as the smallest rectangular area that can contain the component and its land pattern.
 	- Courtyard excess is a buffer around this to mark the minimum electrical and mechanical clearances around the courtyard.
@@ -25,6 +27,8 @@
 	- At SparkFun we use 0.2 mm courtyard excess rounded to the nearest 0.05 mm. This is roughly the nominal defined by the standard. 
 
 ![Courtyard example](https://github.com/sparkfun/SparkFun-Eagle-Libraries/raw/master/images/CourtyardExcess.png)
+
+_Example of 0.2 mm courtyard excess for an 0603 package_
 
 - Pins
 	- Make pin names numeric.
