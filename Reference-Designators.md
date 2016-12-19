@@ -23,7 +23,7 @@ International Standard Reference Designators (and some others we've agreed upon)
 <tr><td>RN</td><td>Resistor Network</td></tr>
 <tr> <td>RT</td><td>Thermistor</td></tr>
 <tr><td>VR</td><td>Varistor</td></tr>
-<tr><td>S</td><td>Switch, Push Button<//td></tr>
+<tr><td>S</td><td>Switch, Push Button</td></tr>
 <tr><td>T</td><td>Transformers</td></tr>
 <tr> <td>TC</td><td>Thermocouple</td></tr>
 <tr><td>TP</td><td>Test Point</td></tr>
